@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ── Palette centrale ── */
+    --color-primary:   194 65 12;    /* #c2410c — rouge terre */
+    --color-secondary: 217 119 6;    /* #d97706 — ambre chaud */
+    --color-accent:    132 204 22;   /* #84cc16 — vert lime */
+
+    /* ── PrimeVue → palette centrale ── */
+    --p-primary-500:          rgb(var(--color-primary));
+    --p-primary-color:        rgb(var(--color-primary));
+    --p-primary-hover-color:  rgb(var(--color-primary) / 0.85);
+    --p-primary-active-color: rgb(var(--color-primary) / 0.70);
+
+    --p-focus-ring-color:  rgb(var(--color-accent) / 0.30);
+    --p-focus-ring-width:  2px;
+    --p-focus-ring-style:  solid;
+
+    --p-highlight-background:       rgb(var(--color-primary) / 0.10);
+    --p-highlight-color:            rgb(var(--color-primary));
+    --p-highlight-focus-background: rgb(var(--color-primary) / 0.20);
+
+    --p-anchor-color:       rgb(var(--color-accent));
+    --p-anchor-hover-color: rgb(var(--color-accent) / 0.80);
+  }
+
+  .dark {
+    --color-primary:   249 115 22;
+    --color-secondary: 251 191 36;
+    --color-accent:    163 230 53;
+  }
+}

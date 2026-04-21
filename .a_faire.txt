@@ -1,0 +1,8 @@
+
+=> setup le client api ✅ 
+=> faire le layout ✅
+=>apprendre  L'auth avec google
+=>icon du button de se connecté et Password ✅
+=>different footer 
+hero section et si possible les 
+=> toast 
